@@ -1,6 +1,6 @@
 <h1>GuitarWatch</h1>
 
-**English(US):** platform dedicated to discovering musical instruments and finding the best deals.
+**english(US):** platform dedicated to discovering musical instruments and finding the best deals.
 
 <hr>
 
@@ -20,7 +20,7 @@ my most ambitious project so far. an ongoing effort to build a platform focused 
 
 <hr>
 
-**Português(Brasil):** plataforma dedicada à descoberta de instrumentos musicais e à busca das melhores ofertas.
+**português(BR):** plataforma dedicada à descoberta de instrumentos musicais e à busca das melhores ofertas.
 
 <hr>
 
